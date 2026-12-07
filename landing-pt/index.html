@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Reset Financeiro em 7 Dias | Money no Sofá Everyday Money</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0a0c10;
+      --card-bg: #12161f;
+      --card-border: rgba(255, 255, 255, 0.08);
+      --accent-gold: #d4af37;
+      --accent-emerald: #10b981;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --font-heading: 'Cinzel', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    
+    /* Header / Nav */
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--card-border);
+      background: rgba(10, 12, 16, 0.85);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav-wrapper { display: flex; justify-content: space-between; align-items: center; }
+    .logo {
+      font-family: var(--font-heading);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #fff;
+    }
+    .logo span { color: var(--accent-gold); }
+    .badge {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      background: rgba(212, 175, 55, 0.15);
+      color: var(--accent-gold);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 90px 0 60px;
+      text-align: center;
+      position: relative;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 350px;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.12) 0%, rgba(10, 12, 16, 0) 70%);
+      pointer-events: none;
+    }
+    .hero h1 {
+      font-family: var(--font-heading);
+      font-size: 44px;
+      line-height: 1.25;
+      font-weight: 700;
+      margin: 20px 0 16px;
+      max-width: 880px;
+      margin-left: auto;
+      margin-right: auto;
+      letter-spacing: -0.5px;
+    }
+    .hero p.lead {
+      font-size: 19px;
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto 36px;
+      font-weight: 400;
+    }
+    .philosophy-banner {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--card-border);
+      border-left: 3px solid var(--accent-gold);
+      padding: 18px 24px;
+      border-radius: 8px;
+      max-width: 760px;
+      margin: 0 auto 48px;
+      font-style: italic;
+      color: #e5e7eb;
+      font-size: 15px;
+    }
+
+    /* Form Card */
+    .optin-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 40px;
+      max-width: 580px;
+      margin: 0 auto 60px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      text-align: left;
+    }
+    .optin-card h3 {
+      font-family: var(--font-heading);
+      font-size: 22px;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    .optin-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #d1d5db;
+    }
+    .form-control {
+      width: 100%;
+      padding: 14px 16px;
+      background: #0d1017;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      color: #fff;
+      font-size: 15px;
+      transition: border-color 0.2s;
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent-gold);
+    }
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 24px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .checkbox-group input { margin-top: 3px; accent-color: var(--accent-gold); }
+    .btn-submit {
+      width: 100%;
+      background: linear-gradient(135deg, #d4af37 0%, #b8972e 100%);
+      color: #000;
+      font-weight: 700;
+      font-size: 16px;
+      padding: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      letter-spacing: 0.5px;
+    }
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.35);
+    }
+
+    /* Program Pillars */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+      margin: 80px 0;
+    }
+    .pillar-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 32px;
+      transition: border-color 0.2s;
+    }
+    .pillar-card:hover { border-color: rgba(212, 175, 55, 0.4); }
+    .pillar-num {
+      font-family: var(--font-heading);
+      font-size: 28px;
+      color: var(--accent-gold);
+      margin-bottom: 12px;
+    }
+    .pillar-card h4 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .pillar-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--card-border);
+      padding: 40px 0;
+      text-align: center;
+      font-size: 13px;
+      color: #6b7280;
+    }
+    footer a { color: var(--accent-gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrapper">
+      <div class="logo">MONEY NO SOFÁ <span>EVERYDAY</span></div>
+      <div class="badge">Educação Financeira & Dignidade</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge">MÉTODO PRÁTICO EM 7 DIAS</div>
+      <h1>Organize Seu Dinheiro. Estanque o Sangramento Invisível. Viva em Paz.</h1>
+      <p class="lead">Um guia cirúrgico de 15 minutos por dia para famílias e pessoas comuns que desejam acabar com a angústia do salário curto e recuperar o controle da própria vida.</p>
+      
+      <div class="philosophy-banner">
+        "Não vendemos sonhos de enriquecimento rápido. Ajudamos pessoas comuns a organizar o próprio dinheiro e abrir espaço para uma vida melhor."
+        <br><strong>— Manifesto Money no Sofá</strong>
+      </div>
+
+      <div class="optin-card">
+        <h3>Receba o Mini E-Book Gratuito</h3>
+        <p>Acesse o resumo executivo dos 7 dias e receba nossa newsletter semanal exclusiva.</p>
+        
+        <form id="optinForm" action="/api/v1/subscribe" method="POST">
+          <input type="hidden" name="program" value="EVERYDAY_MONEY">
+          <input type="hidden" name="locale" value="pt-BR">
+          <input type="hidden" name="source" value="landing_page_reset_7d_pt">
+          
+          <div class="form-group">
+            <label for="name">Seu Nome</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Como podemos te chamar?" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Seu Melhor E-mail</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="exemplo@email.com" required>
+          </div>
+
+          <div class="checkbox-group">
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent">Concordo em receber o guia gratuito e a newsletter semanal do Money no Sofá com conteúdos educativos. Posso cancelar com 1 clique a qualquer momento.</label>
+          </div>
+
+          <button type="submit" class="btn-submit">ACESSAR O GUIA GRATUITO AGORA</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="pillars">
+      <div class="pillar-card">
+        <div class="pillar-num">01</div>
+        <h4>Auditoria da Clareza</h4>
+        <p>Descubra os vazamentos ocultos dos últimos 90 dias com o teste simples dos 3 marcadores de texto. Sem julgamento, apenas fatos.</p>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-num">02</div>
+        <h4>A Arquitetura das 3 Contas</h4>
+        <p>Substitua planilhas complexas por uma separação física inteligente: A Máquina Vital, o Tanque de Paz e a Conta para Viver Sem Culpa.</p>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-num">03</div>
+        <h4>Automação no Dia do Salário</h4>
+        <p>Elimine a dependência da força de vontade. Em 4 horas após o pagamento, suas reservas e contas fixas são quitadas automaticamente.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Money no Sofá. Todos os direitos reservados. Operação Everyday Money & B2C Intelligence.</p>
+      <p>Políticas de Privacidade · Termos de Uso · Zero Spam Garantido</p>
+    </div>
+  </footer>
+
+</body>
+</html>

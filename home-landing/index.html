@@ -1,0 +1,516 @@
+<!-- wp:html -->
+<!-- MNS HOME · NOVA CONVERSION LANDING v1 (2026-11-29). Single namespace: #mns-lp / .mlp-*. Header/footer stay global. -->
+<style id="mns-lp-css">
+body.home{margin:0;overflow-x:hidden;background:#07111f}
+body.home .menu-mns-global-main-2026-container,body.home #menu-mns-global-main-2026{display:none!important}
+body.home .mns-main,body.home .mns-content,body.home .mns-container{width:100%;max-width:none;margin:0;padding:0;background:transparent}
+body.home .entry-title,body.home article>h1,body.home .mns-title{display:none}
+#mns-lp{--ink:#07111f;--ink2:#0d1d31;--cream:#f5f1e8;--paper:#fffdf8;--text:#4e5b6b;--line:#ded6c7;--gold:#d9ad55;--gold-d:#b88727;--gold-l:#f0cf77;--r:20px;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;width:100%;background:var(--cream);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+#mns-lp *,#mns-lp *:before,#mns-lp *:after{box-sizing:border-box}
+#mns-lp a{text-decoration:none}
+#mns-lp img{max-width:100%}
+#mns-lp h1,#mns-lp h2,#mns-lp h3,#mns-lp p,#mns-lp ul,#mns-lp ol,#mns-lp figure{margin:0;padding:0}
+#mns-lp ul,#mns-lp ol{list-style:none}
+#mns-lp h1,#mns-lp h2,#mns-lp h3,#mns-lp summary{text-wrap:balance}
+#mns-lp p{text-wrap:pretty}
+#mns-lp :focus-visible{outline:3px solid var(--gold-l);outline-offset:3px}
+#mns-lp .mlp-shell{width:min(1200px,calc(100% - 40px));margin:0 auto}
+#mns-lp .mlp-kicker{display:inline-block;color:var(--gold-d);font:900 11px/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+#mns-lp .mlp-dark .mlp-kicker{color:var(--gold-l)}
+#mns-lp .mlp-btn{display:inline-flex;min-height:54px;align-items:center;justify-content:center;gap:8px;padding:0 26px;border:1px solid var(--gold);border-radius:999px;background:var(--gold);color:var(--ink);font:900 13px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 28px rgba(217,173,85,.28);transition:background-color .2s,box-shadow .2s,transform .2s}
+#mns-lp .mlp-btn:hover{background:var(--gold-l);border-color:var(--gold-l);transform:translateY(-2px);box-shadow:0 14px 34px rgba(217,173,85,.42)}
+#mns-lp .mlp-btn.is-ghost{background:transparent;border-color:var(--line);color:var(--ink);box-shadow:none}
+#mns-lp .mlp-btn.is-ghost:hover{border-color:var(--ink)}
+#mns-lp .mlp-dark .mlp-btn.is-ghost{border-color:rgba(255,255,255,.28);color:#fff}
+#mns-lp .mlp-dark .mlp-btn.is-ghost:hover{border-color:var(--gold-l);color:var(--gold-l)}
+#mns-lp .mlp-sec{padding:clamp(64px,8vw,108px) 0}
+#mns-lp .mlp-head{max-width:780px;margin:0 auto clamp(34px,4vw,52px);text-align:center}
+#mns-lp .mlp-head h2{margin-top:12px;color:var(--ink);font:800 clamp(34px,4.4vw,56px)/1.02 var(--serif);letter-spacing:-.035em}
+#mns-lp .mlp-head p{max-width:620px;margin:16px auto 0;color:var(--text);font-size:17px;line-height:1.6}
+#mns-lp .mlp-dark{background:var(--ink);color:#fff}
+#mns-lp .mlp-dark h2{color:#fff}
+/* HERO */
+#mns-lp .mlp-hero{position:relative;overflow:hidden;padding:clamp(36px,5.5vw,80px) 0 0;background:radial-gradient(110% 90% at 88% 0%,#17365a 0%,rgba(7,17,31,0) 58%),radial-gradient(60% 60% at 0% 100%,rgba(184,135,39,.16) 0%,rgba(7,17,31,0) 60%),var(--ink)}
+#mns-lp .mlp-hero-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:"head media" "act media";column-gap:clamp(28px,4.5vw,64px);row-gap:22px;align-items:start}
+#mns-lp .mlp-hero-head{grid-area:head;align-self:end}
+#mns-lp .mlp-hero-media{grid-area:media;align-self:center}
+#mns-lp .mlp-hero-act{grid-area:act}
+#mns-lp .mlp-hero h1{margin-top:14px;color:#fff;font:800 clamp(42px,4.4vw,62px)/1 var(--serif);letter-spacing:-.04em}
+#mns-lp .mlp-hero h1 em{display:block;color:var(--gold-l);font-style:normal}
+#mns-lp .mlp-lead{max-width:46ch;color:#c9d5e3;font-size:17px;line-height:1.6}
+#mns-lp .mlp-lead strong{color:#fff}
+/* MODERN NOVA AI INPUT (2026 Sleek Glassmorphic Edition) */
+#mns-lp .mlp-ai-tag{display:inline-flex;align-items:center;gap:7px;padding:5px 12px;border-radius:999px;background:rgba(240,207,119,.10);border:1px solid rgba(240,207,119,.25);color:var(--gold-l);font:800 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+#mns-lp .mlp-ask{display:flex;align-items:center;gap:10px;margin-top:20px;padding:8px 8px 8px 16px;border-radius:20px;background:rgba(13,29,49,.75);border:1px solid rgba(240,207,119,.30);box-shadow:0 24px 60px rgba(0,0,0,.55),inset 0 1px 1px rgba(255,255,255,.12);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);transition:border-color .25s,box-shadow .25s}
+#mns-lp .mlp-ask:focus-within{border-color:var(--gold-l);box-shadow:0 0 35px rgba(217,173,85,.28),inset 0 1px 1px rgba(255,255,255,.2)}
+#mns-lp .mlp-ask-icon{display:flex;align-items:center;justify-content:center;color:var(--gold-l);flex-shrink:0}
+#mns-lp .mlp-ask input{flex:1;min-width:0;height:48px;padding:0 8px;border:0;background:transparent;color:#fff;font:500 16px/1.2 var(--sans);outline:none;box-shadow:none}
+#mns-lp .mlp-ask input::placeholder{color:#7d8ea3}
+#mns-lp .mlp-ask-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+#mns-lp .mlp-ask-mic{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;border:0;background:rgba(255,255,255,.06);color:#9fb0c4;cursor:pointer;transition:color .2s,background-color .2s}
+#mns-lp .mlp-ask-mic:hover{color:#fff;background:rgba(255,255,255,.12)}
+#mns-lp .mlp-ask .mlp-btn{min-height:46px;height:46px;padding:0 20px;border-radius:14px;background:linear-gradient(135deg,var(--gold-l) 0%,var(--gold) 100%);color:var(--ink);border:none;box-shadow:0 6px 20px rgba(217,173,85,.32);white-space:nowrap;font:900 12px/1 var(--sans);letter-spacing:.06em}
+#mns-lp .mlp-ask .mlp-btn:hover{filter:brightness(1.08);transform:translateY(-1px);box-shadow:0 8px 24px rgba(217,173,85,.45)}
+#mns-lp .mlp-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#mns-lp .mlp-chips button{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 14px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(255,255,255,.03);color:#d0dce8;font:700 12px/1 var(--sans);cursor:pointer;transition:border-color .2s,color .2s,background-color .2s,transform .2s}
+#mns-lp .mlp-chips button:hover{border-color:var(--gold-l);color:var(--gold-l);background:rgba(240,207,119,.10);transform:translateY(-1px)}
+#mns-lp .mlp-checks{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:18px;color:#9fb2c7;font:700 12px/1.4 var(--sans)}
+#mns-lp .mlp-checks li{display:flex;align-items:center;gap:6px}
+#mns-lp .mlp-checks li svg{width:16px;height:16px;color:var(--gold-l);flex-shrink:0}
+#mns-lp .mlp-proof{margin-top:clamp(40px,5.5vw,68px);border:1px solid rgba(255,255,255,.09);border-radius:20px;background:rgba(13,29,49,.45);backdrop-filter:blur(10px)}
+#mns-lp .mlp-proof ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+#mns-lp .mlp-proof li{display:flex;flex-direction:column;gap:5px;padding:22px 18px;border-left:1px solid rgba(255,255,255,.08);text-align:center}
+#mns-lp .mlp-proof li:first-child{border-left:0}
+#mns-lp .mlp-proof b{color:var(--gold-l);font:800 24px/1.1 var(--serif)}
+#mns-lp .mlp-proof span{color:#8ea3b8;font:700 11px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+/* CAROUSEL — artwork is 1672×941 with baked-in copy: frame uses the exact ratio, nothing is cropped or overlaid. */
+#mns-lp .mlp-car-frame{position:relative;width:100%;aspect-ratio:1672/941;overflow:hidden;border:1px solid rgba(240,207,119,.30);border-radius:18px;background:#050b14;box-shadow:0 34px 90px rgba(0,0,0,.5)}
+#mns-lp .mlp-slide{position:absolute;inset:0;display:block;opacity:0;visibility:hidden;transition:opacity .6s ease,visibility 0s .6s}
+#mns-lp .mlp-slide.is-on{opacity:1;visibility:visible;transition:opacity .6s ease}
+#mns-lp .mlp-slide picture{display:block;width:100%;height:100%}
+#mns-lp .mlp-slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+#mns-lp .mlp-slide .mlp-slide-bg{display:none}
+#mns-lp .mlp-car-bar{display:none;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+#mns-lp.mlp-js .mlp-car-bar{display:flex}
+#mns-lp .mlp-car-count{min-width:62px;color:#8ea1b7;font:800 11px/1 var(--sans);letter-spacing:.14em}
+#mns-lp .mlp-car-dots{display:flex;flex:1;flex-wrap:wrap;justify-content:center;gap:0}
+#mns-lp .mlp-car-dots button{position:relative;width:22px;height:32px;padding:0;border:0;background:transparent;cursor:pointer}
+#mns-lp .mlp-car-dots button:after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;border-radius:99px;background:rgba(255,255,255,.32);transform:translate(-50%,-50%);transition:width .25s,background-color .25s}
+#mns-lp .mlp-car-dots button[aria-current="true"]:after{width:20px;background:var(--gold-l)}
+#mns-lp .mlp-car-ctrl{display:flex;gap:6px}
+#mns-lp .mlp-car-ctrl button{display:grid;place-items:center;width:38px;height:38px;padding:0;border:1px solid rgba(255,255,255,.2);border-radius:50%;background:transparent;color:#fff;font:700 16px/1 var(--sans);cursor:pointer;transition:border-color .2s,color .2s}
+#mns-lp .mlp-car-ctrl button:hover{border-color:var(--gold-l);color:var(--gold-l)}
+#mns-lp .mlp-proof{margin-top:clamp(40px,5.5vw,72px);border-top:1px solid rgba(255,255,255,.1)}
+#mns-lp .mlp-proof ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+#mns-lp .mlp-proof li{display:flex;flex-direction:column;gap:4px;padding:22px 18px;border-left:1px solid rgba(255,255,255,.08);text-align:center}
+#mns-lp .mlp-proof li:first-child{border-left:0}
+#mns-lp .mlp-proof b{color:var(--gold-l);font:800 22px/1.1 var(--serif)}
+#mns-lp .mlp-proof span{color:#9fb0c4;font:700 11px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+/* HOW */
+#mns-lp .mlp-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:step}
+#mns-lp .mlp-step{position:relative;padding:30px 28px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+#mns-lp .mlp-step:before{counter-increment:step;content:"0" counter(step);display:block;margin-bottom:18px;color:var(--gold-d);font:800 40px/1 var(--serif)}
+#mns-lp .mlp-step h3{color:var(--ink);font:800 23px/1.15 var(--serif);letter-spacing:-.02em}
+#mns-lp .mlp-step p{margin-top:10px;color:var(--text);font-size:15px;line-height:1.6}
+#mns-lp .mlp-hi{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 22px;margin-top:28px;padding:22px 26px;border-radius:var(--r);background:var(--ink);color:#d5dfea;text-align:center}
+#mns-lp .mlp-hi b{padding:8px 14px;border:1px solid rgba(240,207,119,.45);border-radius:999px;color:var(--gold-l);font:900 12px/1 var(--sans);letter-spacing:.12em;white-space:nowrap}
+#mns-lp .mlp-hi span{font-size:15px;line-height:1.5}
+/* USE CASES */
+#mns-lp .mlp-use{background:var(--paper)}
+#mns-lp .mlp-cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#mns-lp .mlp-case{display:flex;min-height:208px;flex-direction:column;padding:26px;border:1px solid var(--line);border-radius:var(--r);background:var(--cream);color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
+#mns-lp .mlp-case:hover{transform:translateY(-4px);border-color:var(--gold-d);box-shadow:0 18px 40px rgba(7,17,31,.09)}
+#mns-lp .mlp-case small{color:var(--gold-d);font:900 10px/1.2 var(--sans);letter-spacing:.14em}
+#mns-lp .mlp-case h3{margin-top:12px;font:800 25px/1.1 var(--serif);letter-spacing:-.02em}
+#mns-lp .mlp-case p{margin-top:10px;color:var(--text);font-size:14px;line-height:1.55}
+#mns-lp .mlp-case span{margin-top:auto;padding-top:18px;color:var(--ink);font:900 12px/1 var(--sans);letter-spacing:.08em}
+#mns-lp .mlp-case:hover span{color:var(--gold-d)}
+/* PRICING */
+#mns-lp .mlp-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch;max-width:1080px;margin:0 auto}
+#mns-lp .mlp-plan{position:relative;display:flex;flex-direction:column;padding:32px 28px;border:1px solid var(--line);border-radius:24px;background:var(--paper)}
+#mns-lp .mlp-plan.is-best{border:2px solid var(--gold);background:var(--ink);color:#fff;box-shadow:0 28px 60px rgba(7,17,31,.22)}
+#mns-lp .mlp-plan-badge{position:absolute;top:-13px;left:50%;padding:7px 14px;border-radius:999px;background:var(--gold);color:var(--ink);font:900 10px/1 var(--sans);letter-spacing:.12em;white-space:nowrap;transform:translateX(-50%)}
+#mns-lp .mlp-plan h3{color:inherit;font:900 12px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+#mns-lp .mlp-plan-price{display:flex;align-items:baseline;gap:6px;margin-top:16px}
+#mns-lp .mlp-plan-price b{font:800 58px/1 var(--serif);letter-spacing:-.04em}
+#mns-lp .mlp-plan-price span{color:var(--text);font-size:15px;font-weight:700}
+#mns-lp .mlp-plan.is-best .mlp-plan-price span,#mns-lp .mlp-plan.is-best .mlp-plan-note{color:#aebdce}
+#mns-lp .mlp-plan-note{min-height:21px;margin-top:6px;color:var(--text);font-size:14px}
+#mns-lp .mlp-plan ul{display:grid;gap:11px;margin:24px 0 28px;padding-top:22px;border-top:1px solid var(--line)}
+#mns-lp .mlp-plan.is-best ul{border-color:rgba(255,255,255,.14)}
+#mns-lp .mlp-plan li{display:flex;gap:10px;font-size:14px;line-height:1.45}
+#mns-lp .mlp-plan li:before{content:"✓";flex:0 0 auto;color:var(--gold-d);font-weight:900}
+#mns-lp .mlp-plan.is-best li:before{color:var(--gold-l)}
+#mns-lp .mlp-plan .mlp-btn{width:100%;margin-top:auto}
+#mns-lp .mlp-fine{max-width:760px;margin:26px auto 0;color:var(--text);font-size:12px;line-height:1.6;text-align:center}
+/* TRILOGY — 4:5 posters already contain their titles: shown whole, no text on top. */
+#mns-lp .mlp-tri-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
+#mns-lp .mlp-tri-copy h2{margin-top:12px;font:800 clamp(36px,4.4vw,58px)/1 var(--serif);letter-spacing:-.035em}
+#mns-lp .mlp-tri-copy>p{margin-top:16px;color:#c1cfdf;font-size:17px;line-height:1.6}
+#mns-lp .mlp-tri-list{display:grid;gap:10px;margin-top:22px}
+#mns-lp .mlp-tri-list li{display:flex;gap:12px;color:#e6edf4;font-size:15px;line-height:1.4}
+#mns-lp .mlp-tri-list b{flex:0 0 auto;color:var(--gold-l);font:900 11px/1.6 var(--sans);letter-spacing:.12em}
+#mns-lp .mlp-tri-price{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
+#mns-lp .mlp-tri-price b{font:800 46px/1 var(--serif)}
+#mns-lp .mlp-tri-price del{color:#8193a8;font-size:18px}
+#mns-lp .mlp-tri-price span{padding:6px 10px;border-radius:999px;background:rgba(240,207,119,.14);color:var(--gold-l);font:900 11px/1 var(--sans);letter-spacing:.1em}
+#mns-lp .mlp-tri-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+#mns-lp .mlp-tri-books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,18px);align-items:start}
+#mns-lp .mlp-book{display:block;color:#fff}
+#mns-lp .mlp-book:nth-child(2){margin-top:-28px}
+#mns-lp .mlp-book img{display:block;width:100%;height:auto;aspect-ratio:1122/1402;object-fit:cover;border:1px solid rgba(240,207,119,.28);border-radius:12px;background:#050b14;box-shadow:0 24px 50px rgba(0,0,0,.45);transition:transform .25s,box-shadow .25s}
+#mns-lp .mlp-book:hover img{transform:translateY(-6px);box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px var(--gold-l)}
+#mns-lp .mlp-book figcaption{margin-top:12px;color:#9fb0c4;font:800 10px/1.3 var(--sans);letter-spacing:.12em;text-align:center}
+/* FAQ */
+#mns-lp .mlp-faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:start}
+#mns-lp .mlp-faq-side h2{margin-top:12px;font:800 clamp(34px,4vw,50px)/1.02 var(--serif);letter-spacing:-.035em}
+#mns-lp .mlp-faq-side p{margin:16px 0 24px;color:var(--text);font-size:16px;line-height:1.6}
+#mns-lp .mlp-faq details{border-bottom:1px solid var(--line)}
+#mns-lp .mlp-faq details:first-child{border-top:1px solid var(--line)}
+#mns-lp .mlp-faq summary{position:relative;padding:22px 44px 22px 0;color:var(--ink);font:800 19px/1.3 var(--serif);cursor:pointer;list-style:none}
+#mns-lp .mlp-faq summary::-webkit-details-marker{display:none}
+#mns-lp .mlp-faq summary:after{content:"+";position:absolute;right:4px;top:50%;display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;color:var(--gold-d);font:700 18px/1 var(--sans);transform:translateY(-50%);transition:transform .2s}
+#mns-lp .mlp-faq details[open] summary:after{content:"–"}
+#mns-lp .mlp-faq details p{padding:0 44px 22px 0;color:var(--text);font-size:15px;line-height:1.65}
+/* FINAL */
+#mns-lp .mlp-final{position:relative;overflow:hidden;background:radial-gradient(70% 90% at 50% 0%,#17365a 0%,rgba(7,17,31,0) 70%),var(--ink)}
+#mns-lp .mlp-final-cta{max-width:820px;margin:0 auto;text-align:center}
+#mns-lp .mlp-final-cta h2{margin-top:14px;font:800 clamp(38px,5vw,68px)/.98 var(--serif);letter-spacing:-.04em}
+#mns-lp .mlp-final-cta h2 em{color:var(--gold-l);font-style:normal}
+#mns-lp .mlp-final-cta p{max-width:560px;margin:18px auto 28px;color:#c1cfdf;font-size:17px;line-height:1.6}
+#mns-lp .mlp-final-cta .mlp-btn{min-height:60px;padding:0 34px;font-size:14px}
+#mns-lp .mlp-final-cta small{display:block;margin-top:14px;color:#8ea1b7;font-size:12px;font-weight:700}
+#mns-lp .mlp-news{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,480px);gap:28px;align-items:center;max-width:1000px;margin:clamp(56px,7vw,88px) auto 0;padding:clamp(24px,3vw,36px);border:1px solid rgba(240,207,119,.28);border-radius:24px;background:rgba(255,255,255,.04)}
+#mns-lp .mlp-news h3{margin-top:10px;color:#fff;font:800 clamp(26px,2.6vw,34px)/1.05 var(--serif);letter-spacing:-.02em}
+#mns-lp .mlp-news p{margin-top:10px;color:#b7c6d6;font-size:15px;line-height:1.55}
+#mns-lp .mlp-news .tnp-subscription{max-width:none!important;margin:0!important}
+#mns-lp .mlp-news form{display:flex;gap:8px;padding:6px;border-radius:16px;background:#fff}
+#mns-lp .mlp-news .tnp-field{flex:1;min-width:0;margin:0!important}
+#mns-lp .mlp-news .tnp-field-button{flex:0 0 auto}
+#mns-lp .mlp-news .tnp-field label{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+#mns-lp .mlp-news input.tnp-email{width:100%!important;height:50px!important;min-height:0!important;margin:0!important;padding:0 14px!important;border:0!important;border-radius:11px!important;background:transparent!important;color:var(--ink)!important;font:500 16px/1.2 var(--sans)!important;box-shadow:none!important}
+#mns-lp .mlp-news input.tnp-submit{height:50px!important;margin:0!important;padding:0 20px!important;border:0!important;border-radius:11px!important;background:var(--gold)!important;color:var(--ink)!important;font:900 12px/1 var(--sans)!important;letter-spacing:.06em!important;text-transform:uppercase!important;cursor:pointer!important}
+#mns-lp .mlp-news input.tnp-submit:hover{background:var(--gold-l)!important}
+#mns-lp .mlp-news-trust{margin-top:10px!important;color:#8ea1b7!important;font-size:12px!important}
+/* STICKY MOBILE CTA */
+#mns-lp .mlp-sticky{display:none}
+@media(max-width:980px){
+#mns-lp .mlp-hero-grid{grid-template-columns:1fr;grid-template-areas:"head" "media" "act";row-gap:24px}
+#mns-lp .mlp-hero-head{align-self:start}
+#mns-lp .mlp-lead{max-width:none}
+#mns-lp .mlp-proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+#mns-lp .mlp-proof li:nth-child(3){border-left:0}
+#mns-lp .mlp-proof li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.08)}
+#mns-lp .mlp-steps,#mns-lp .mlp-plans{grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto}
+#mns-lp .mlp-plan.is-best{order:-1;margin-top:10px}
+#mns-lp .mlp-plan:first-child{order:2}
+#mns-lp .mlp-cases{grid-template-columns:repeat(2,minmax(0,1fr))}
+#mns-lp .mlp-tri-grid,#mns-lp .mlp-faq-grid,#mns-lp .mlp-news{grid-template-columns:1fr}
+#mns-lp .mlp-tri-books{order:-1}
+}
+@media(max-width:767px){
+#mns-lp .mlp-shell{width:calc(100% - 28px)}
+#mns-lp .mlp-hero{padding-top:28px}
+#mns-lp .mlp-hero h1{font-size:clamp(36px,10.4vw,46px)}
+#mns-lp .mlp-lead{font-size:16px}
+#mns-lp .mlp-ask{flex-wrap:wrap;padding:12px;gap:8px}
+#mns-lp .mlp-ask input{width:100%;height:44px}
+#mns-lp .mlp-ask-actions{width:100%;justify-content:space-between;margin-top:2px}
+#mns-lp .mlp-ask .mlp-btn{flex:1;margin-left:8px}
+/* Mobile: 4:5 frame = exact ratio of the 4:5 artwork. 16:9-only art is shown whole over a blurred copy of itself. */
+#mns-lp .mlp-car-frame{aspect-ratio:1122/1402;border-radius:14px}
+#mns-lp .mlp-slide--wide .mlp-slide-bg{display:block;position:absolute;inset:0;filter:blur(22px) brightness(.5);transform:scale(1.2)}
+#mns-lp .mlp-slide--wide .mlp-slide-img{position:absolute;inset:0;object-fit:contain}
+#mns-lp .mlp-car-dots{display:none}
+#mns-lp .mlp-proof li{padding:16px 10px}
+#mns-lp .mlp-proof b{font-size:19px}
+#mns-lp .mlp-proof span{font-size:10px}
+#mns-lp .mlp-cases{grid-template-columns:1fr}
+#mns-lp .mlp-step{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;padding:22px}
+#mns-lp .mlp-step:before{grid-row:span 2;margin:0;font-size:32px}
+#mns-lp .mlp-step h3{font-size:20px}
+#mns-lp .mlp-step p{margin-top:6px}
+#mns-lp .mlp-case{min-height:0}
+#mns-lp .mlp-book:nth-child(2){margin-top:0}
+#mns-lp .mlp-book figcaption{font-size:9px;letter-spacing:.08em}
+#mns-lp .mlp-tri-cta .mlp-btn,#mns-lp .mlp-faq-side .mlp-btn{width:100%}
+#mns-lp .mlp-faq summary{font-size:17px}
+#mns-lp .mlp-news form{flex-direction:column}
+#mns-lp .mlp-news input.tnp-submit{width:100%!important}
+#mns-lp .mlp-final-cta .mlp-btn{width:100%}
+#mns-lp .mlp-sticky{position:fixed;z-index:9990;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;border:1px solid rgba(240,207,119,.35);border-radius:18px;background:rgba(7,17,31,.96);box-shadow:0 18px 40px rgba(0,0,0,.4);visibility:hidden;transform:translateY(140%);transition:transform .3s ease,visibility 0s .3s}
+#mns-lp .mlp-sticky.is-on{visibility:visible;transform:none;transition:transform .3s ease}
+#mns-lp .mlp-sticky span{color:#fff;font:800 13px/1.25 var(--sans)}
+#mns-lp .mlp-sticky small{display:block;color:#9fb0c4;font-size:11px;font-weight:700}
+#mns-lp .mlp-sticky .mlp-btn{min-height:46px;padding:0 18px;font-size:12px;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){#mns-lp *{transition:none!important;animation:none!important}}
+</style>
+<div id="mns-lp">
+<!-- 1 · HERO: one promise, one action -->
+<section class="mlp-hero mlp-dark" id="mlpHero" aria-labelledby="mlpTitle">
+<div class="mlp-shell mlp-hero-grid">
+<div class="mlp-hero-head">
+<span class="mlp-kicker">NOVA · Money AI by Money no Sofá</span>
+<h1 id="mlpTitle">The world moves fast. <em>You stay in control.</em></h1>
+</div>
+<div class="mlp-hero-media">
+<div class="mlp-car" id="mlpCar" role="region" aria-roledescription="carousel" aria-label="Money no Sofá highlights">
+<div class="mlp-car-frame">
+<a class="mlp-slide is-on" href="/money-ai/support-nova/" data-mlp-cta="hero-nova" aria-label="Chaos doesn't have to get inside your head. Support NOVA from $1"><picture><source media="(max-width:767px)" srcset="https://moneynosofa.com/wp-content/uploads/2026/09/05_sharks_mobile_4x5.webp" width="1122" height="1402"><img src="https://moneynosofa.com/wp-content/uploads/2026/09/caos_e_conforto_ao_por_do_sol.webp" width="1672" height="941" alt="NOVA campaign: a calm woman with a NOVA mug, laptop and her golden retriever on a leather sofa in a stormy sea full of sharks at sunset. Chaos doesn't have to get inside your head. NOVA, AI made by humans. 49% AI, 51% HI. Support NOVA, $1." loading="eager" fetchpriority="high" decoding="async"></picture></a>
+<a class="mlp-slide" href="/money-ai/support-nova/" data-mlp-cta="hero-nova" aria-label="Even when everything goes off plan. Support NOVA from $1"><picture><source media="(max-width:767px)" data-srcset="https://moneynosofa.com/wp-content/uploads/2026/09/02_parachute_mobile_4x5.webp" width="1122" height="1402"><img data-src="https://moneynosofa.com/wp-content/uploads/2026/09/nova_lounge_suspenso_ao_por_do_sol.webp" width="1672" height="941" alt="NOVA campaign: a woman with a NOVA mug and laptop relaxes with her dog on a sofa hanging from a parachute above the clouds while a small plane trails smoke. Even when everything goes off plan. NOVA, AI made by humans. 49% AI, 51% HI. Support NOVA, $1." decoding="async"></picture></a>
+<a class="mlp-slide mlp-slide--wide" data-optional="1" href="/money-ai/support-nova/" data-mlp-cta="hero-nova" aria-label="Legends dance. You stay centered. See NOVA plans from $1"><img class="mlp-slide-bg" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-01-legends-dance.webp" alt="" aria-hidden="true" decoding="async"><img class="mlp-slide-img" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-01-legends-dance.webp" width="1672" height="941" alt="NOVA campaign: a footballer's bicycle kick in a packed stadium at sunset beside a calm woman with a NOVA mug, a leather sofa and her golden retriever. Legends dance. You stay centered. NOVA, AI made by humans. 49% AI, 51% HI. $1." decoding="async"></a>
+<a class="mlp-slide mlp-slide--wide" data-optional="1" href="/money-ai/support-nova/" data-mlp-cta="hero-nova" aria-label="Magic moves. You stay focused. See NOVA plans from $1"><img class="mlp-slide-bg" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-02-magic-moves.webp" alt="" aria-hidden="true" decoding="async"><img class="mlp-slide-img" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-02-magic-moves.webp" width="1672" height="941" alt="NOVA campaign: a footballer in a striped number 10 shirt dribbles at full speed while a woman watches calmly from a sofa with her dog and a NOVA laptop. Magic moves. You stay focused. NOVA, AI made by humans. 49% AI, 51% HI. $1." decoding="async"></a>
+<a class="mlp-slide mlp-slide--wide" data-optional="1" href="/money-ai/support-nova/" data-mlp-cta="hero-nova" aria-label="Grace serves. You stay light. See NOVA plans from $1"><img class="mlp-slide-bg" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-03-grace-serves.webp" alt="" aria-hidden="true" decoding="async"><img class="mlp-slide-img" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-03-grace-serves.webp" width="1672" height="941" alt="NOVA campaign: a tennis player hits a forehand on a terrace court above the clouds while a woman relaxes on a sofa with a NOVA mug and her sleeping dog. Grace serves. You stay light. NOVA, AI made by humans. 49% AI, 51% HI. $1." decoding="async"></a>
+<a class="mlp-slide mlp-slide--wide" data-optional="1" href="/money-ai/support-nova/" data-mlp-cta="hero-nova" aria-label="Power lands. You stay calm. See NOVA plans from $1"><img class="mlp-slide-bg" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-04-power-lands.webp" alt="" aria-hidden="true" decoding="async"><img class="mlp-slide-img" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-04-power-lands.webp" width="1672" height="941" alt="NOVA campaign: a tennis player leaps into a serve at sunset while a woman reclines on a sofa with her dog and a NOVA laptop. Power lands. You stay calm. NOVA, AI made by humans. 49% AI, 51% HI. $1." decoding="async"></a>
+<a class="mlp-slide mlp-slide--wide" data-optional="1" href="/money-ai/support-nova/" data-mlp-cta="hero-nova" aria-label="Giants fly. You stay grounded. See NOVA plans from $1"><img class="mlp-slide-bg" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-05-giants-fly.webp" alt="" aria-hidden="true" decoding="async"><img class="mlp-slide-img" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-05-giants-fly.webp" width="1672" height="941" alt="NOVA campaign: a basketball player soars for a dunk in a packed arena while a woman sips from a NOVA mug on a courtside sofa. Giants fly. You stay grounded. NOVA, AI made by humans. 49% AI, 51% HI. $1." decoding="async"></a>
+<a class="mlp-slide mlp-slide--wide" data-optional="1" href="/money-ai/support-nova/" data-mlp-cta="hero-nova" aria-label="The world races. You stay ahead. See NOVA plans from $1"><img class="mlp-slide-bg" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-06-world-races.webp" alt="" aria-hidden="true" decoding="async"><img class="mlp-slide-img" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-06-world-races.webp" width="1672" height="941" alt="NOVA campaign: a classic race car sprays rain down the pit straight while a woman in a NOVA jacket stands by a sofa with her sleeping dog. The world races. You stay ahead. NOVA, AI made by humans. 49% AI, 51% HI. $1." decoding="async"></a>
+<a class="mlp-slide mlp-slide--wide" data-optional="1" href="/money-ai/support-nova/" data-mlp-cta="hero-nova" aria-label="Limits break. You don't have to. See NOVA plans from $1"><img class="mlp-slide-bg" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-07-limits-break.webp" alt="" aria-hidden="true" decoding="async"><img class="mlp-slide-img" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-07-limits-break.webp" width="1672" height="941" alt="NOVA campaign: a sprinter blurs past at sunset while a woman holding a NOVA mug rides a sofa along the track. Limits break. You don't have to. NOVA, AI made by humans. 49% AI, 51% HI. $1." decoding="async"></a>
+<a class="mlp-slide mlp-slide--wide" data-optional="1" href="/money-ai/support-nova/" data-mlp-cta="hero-nova" aria-label="Legends strike. You stay steady. See NOVA plans from $1"><img class="mlp-slide-bg" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-08-legends-strike.webp" alt="" aria-hidden="true" decoding="async"><img class="mlp-slide-img" data-src="https://moneynosofa.com/wp-content/uploads/2026/11/mns-nova-08-legends-strike.webp" width="1672" height="941" alt="NOVA campaign: a fighter throws a high kick inside a cage while a woman sits cross-legged on a sofa with a NOVA mug and her sleeping dog. Legends strike. You stay steady. NOVA, AI made by humans. 49% AI, 51% HI. $1." decoding="async"></a>
+<a class="mlp-slide" href="/product/could-trump-lock-up-bitcoin/" data-mlp-cta="hero-book" aria-label="Could Trump Lock Up Bitcoin? Get the eBook"><picture><source media="(max-width:767px)" data-srcset="https://moneynosofa.com/wp-content/uploads/2026/10/04_MNS_LAB_Could_Trump_Lock_Up_Bitcoin_4x5.webp" width="1122" height="1402"><img data-src="https://moneynosofa.com/wp-content/uploads/2026/10/04_MNS_LAB_Could_Trump_Lock_Up_Bitcoin_16x9.webp" width="1672" height="941" alt="Illustrative editorial scene showing Donald Trump, the US Capitol and a Bitcoin vault. Could Trump Lock Up Bitcoin? Power, control, custody and the future of financial freedom." decoding="async"></picture></a>
+<a class="mlp-slide" href="/product/the-day-bitcoin-was-born/" data-mlp-cta="hero-book" aria-label="The Day Bitcoin Was Born. Get the eBook"><picture><source media="(max-width:767px)" data-srcset="https://moneynosofa.com/wp-content/uploads/2026/10/01_MNS_LAB_The_Day_Bitcoin_Was_Born_4x5.webp" width="1122" height="1402"><img data-src="https://moneynosofa.com/wp-content/uploads/2026/10/01_MNS_LAB_The_Day_Bitcoin_Was_Born_16x9.webp" width="1672" height="941" alt="The Day Bitcoin Was Born: a solitary developer working at computers at night above the city. The night money changed direction. The Bitcoin Trilogy." decoding="async"></picture></a>
+<a class="mlp-slide" href="/product/where-is-satoshi-nakamoto-book/" data-mlp-cta="hero-book" aria-label="Where Is Satoshi Nakamoto? Get the eBook"><picture><source media="(max-width:767px)" data-srcset="https://moneynosofa.com/wp-content/uploads/2026/10/02_MNS_LAB_Where_Is_Satoshi_Nakamoto_4x5.webp" width="1122" height="1402"><img data-src="https://moneynosofa.com/wp-content/uploads/2026/10/02_MNS_LAB_Where_Is_Satoshi_Nakamoto_16x9.webp" width="1672" height="941" alt="Where Is Satoshi Nakamoto? A man studies an evidence board on a rainy night. A mystery behind the birth of Bitcoin. The Bitcoin Trilogy." decoding="async"></picture></a>
+<a class="mlp-slide" href="/product/bitcoin-or-money-book/" data-mlp-cta="hero-book" aria-label="Bitcoin or Money? Get the eBook"><picture><source media="(max-width:767px)" data-srcset="https://moneynosofa.com/wp-content/uploads/2026/10/03_MNS_LAB_Bitcoin_Or_Money_4x5.webp" width="1122" height="1402"><img data-src="https://moneynosofa.com/wp-content/uploads/2026/10/03_MNS_LAB_Bitcoin_Or_Money_16x9.webp" width="1672" height="941" alt="Bitcoin or Money? A man at a crossroads between traditional banking and a glowing Bitcoin city. The question that cuts deeper than price. The Bitcoin Trilogy." decoding="async"></picture></a>
+<a class="mlp-slide" href="/ebooks/" data-mlp-cta="hero-book" aria-label="The Love Prompt. Explore MNS eBooks"><picture><source media="(max-width:767px)" data-srcset="https://moneynosofa.com/wp-content/uploads/2026/10/05_MNS_LAB_The_Love_Prompt_4x5.webp" width="1122" height="1402"><img data-src="https://moneynosofa.com/wp-content/uploads/2026/10/05_MNS_LAB_The_Love_Prompt_16x9.webp" width="1672" height="941" alt="The Love Prompt: a fictional couple at a candlelit table at sunset over the city. When intelligence meets the heart." decoding="async"></picture></a>
+</div>
+<div class="mlp-car-bar">
+<span class="mlp-car-count" aria-hidden="true">01 / 15</span>
+<div class="mlp-car-dots" role="group" aria-label="Choose slide"></div>
+<div class="mlp-car-ctrl"><button type="button" data-car="pause" aria-label="Pause carousel">❚❚</button><button type="button" data-car="prev" aria-label="Previous campaign">‹</button><button type="button" data-car="next" aria-label="Next campaign">›</button></div>
+</div>
+</div>
+</div>
+<div class="mlp-hero-act">
+<div class="mlp-ai-tag">
+  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.39 9.61L22 12L14.39 14.39L12 22L9.61 14.39L2 12L9.61 9.61L12 2Z"/></svg>
+  <span>NOVA · INTELLIGENT FINANCIAL ADVISOR</span>
+</div>
+<p class="mlp-lead">Ask NOVA about bills, debt, a big purchase or Bitcoin and get a clear, calm answer <strong>before the money moves</strong>. Your first 3 questions are free.</p>
+
+<form class="mlp-ask" id="mlpAsk" action="/money-ai/" method="get" role="search" aria-label="Ask NOVA">
+  <div class="mlp-ask-icon" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+  </div>
+  <input id="mlpAskInput" type="text" name="q" autocomplete="off" enterkeyhint="send" placeholder="Ask anything: bills, debt, car purchase, or Bitcoin..." aria-label="Your money question">
+  <div class="mlp-ask-actions">
+    <button type="button" class="mlp-ask-mic" title="Voice prompt" onclick="alert('Voice prompt activated. Speak to NOVA.')">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 02-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+    </button>
+    <button class="mlp-btn" type="submit" data-mlp-cta="hero-ask">
+      <span>Ask NOVA Free</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+</form>
+
+<div class="mlp-chips" aria-label="Example questions">
+  <button type="button" data-mlp-prompt="Can I afford this purchase?">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V6m0 12v-2m0 0c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+    <span>Can I afford it?</span>
+  </button>
+  <button type="button" data-mlp-prompt="Which debt should I pay off first?">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+    <span>Pay off debt</span>
+  </button>
+  <button type="button" data-mlp-prompt="How can I save more each month?">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+    <span>Save more</span>
+  </button>
+  <button type="button" data-mlp-prompt="Is this offer a scam?">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+    <span>Is it a scam?</span>
+  </button>
+</div>
+
+<ul class="mlp-checks">
+  <li>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+    <span>3 free questions</span>
+  </li>
+  <li>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+    <span>No card to start</span>
+  </li>
+  <li>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+    <span>Then $1/month</span>
+  </li>
+</ul>
+</div>
+</div>
+<div class="mlp-shell mlp-proof">
+<ul>
+<li><b>3 free</b><span>Questions to start</span></li>
+<li><b>$1/mo</b><span>Or $10 per year</span></li>
+<li><b>Stripe</b><span>Secure checkout</span></li>
+<li><b>51% HI</b><span>AI made by humans</span></li>
+</ul>
+</div>
+</section>
+<!-- 2 · HOW IT WORKS -->
+<section class="mlp-sec mlp-how" aria-labelledby="mlpHowTitle">
+<div class="mlp-shell">
+<div class="mlp-head"><span class="mlp-kicker">How it works</span><h2 id="mlpHowTitle">From question to clarity in three steps.</h2><p>No dashboards to learn. No account to set up first. Just the decision in front of you.</p></div>
+<ol class="mlp-steps">
+<li class="mlp-step"><h3>Ask your first 3 questions free.</h3><p>Type the money decision you are stuck on, in your own words. Bills, debt, a purchase, Bitcoin.</p></li>
+<li class="mlp-step"><h3>Verify your email with NOVA.</h3><p>One quick check inside NOVA keeps your conversation and your access tied to you.</p></li>
+<li class="mlp-step"><h3>Keep going for $1 a month.</h3><p>Continue through secure Stripe Checkout, using the same email. Or pay $10 for the whole year.</p></li>
+</ol>
+<div class="mlp-hi"><b>49% AI · 51% HI</b><span>NOVA does the math and the research. The judgment, and the decision, stay human. Stay yours.</span></div>
+</div>
+</section>
+<!-- 3 · USE CASES (every card converts straight into NOVA) -->
+<section class="mlp-sec mlp-use" aria-labelledby="mlpUseTitle">
+<div class="mlp-shell">
+<div class="mlp-head"><span class="mlp-kicker">What you can ask</span><h2 id="mlpUseTitle">Bring the decision you keep putting off.</h2><p>Tap a question and NOVA opens with it ready to answer.</p></div>
+<div class="mlp-cases">
+<a class="mlp-case" href="/money-ai/?q=Can%20I%20afford%20this%20purchase%3F" data-mlp-cta="case-afford"><small>SPENDING</small><h3>Can I afford this purchase?</h3><p>See what it really costs against your income, bills and goals.</p><span>ASK NOVA →</span></a>
+<a class="mlp-case" href="/money-ai/?q=Should%20I%20pay%20cash%20or%20finance%3F" data-mlp-cta="case-finance"><small>BIG PURCHASES</small><h3>Should I pay cash or finance?</h3><p>Compare interest, cash cushion and the trade-off you are actually making.</p><span>ASK NOVA →</span></a>
+<a class="mlp-case" href="/money-ai/?q=Which%20debt%20should%20I%20pay%20off%20first%3F" data-mlp-cta="case-debt"><small>DEBT</small><h3>Which debt should I pay off first?</h3><p>Get a clear payoff order and a timeline you can stick to.</p><span>ASK NOVA →</span></a>
+<a class="mlp-case" href="/money-ai/?q=How%20can%20I%20save%20more%20each%20month%3F" data-mlp-cta="case-save"><small>BUDGET</small><h3>How can I save more each month?</h3><p>Find the leaks: subscriptions, fees and habits that quietly add up.</p><span>ASK NOVA →</span></a>
+<a class="mlp-case" href="/money-ai/?q=Is%20this%20offer%20a%20scam%3F" data-mlp-cta="case-scam"><small>PROTECTION</small><h3>Is this offer a scam?</h3><p>Check the red flags before you click, sign or send money.</p><span>ASK NOVA →</span></a>
+<a class="mlp-case" href="/money-ai/?q=Does%20Bitcoin%20make%20sense%20for%20my%20situation%3F" data-mlp-cta="case-bitcoin"><small>BITCOIN</small><h3>Does Bitcoin make sense for me?</h3><p>Understand the risk, the custody and the role it could play, without the hype.</p><span>ASK NOVA →</span></a>
+</div>
+</div>
+</section>
+<!-- 4 · PRICING -->
+<section class="mlp-sec mlp-pricing" id="pricing" aria-labelledby="mlpPriceTitle">
+<div class="mlp-shell">
+<div class="mlp-head"><span class="mlp-kicker">Simple pricing</span><h2 id="mlpPriceTitle">Start free. Stay for a dollar.</h2><p>Try NOVA before you pay anything. If it helps, keep it for less than a coffee a month.</p></div>
+<div class="mlp-plans">
+<div class="mlp-plan"><h3>Free start</h3><div class="mlp-plan-price"><b>$0</b></div><p class="mlp-plan-note">3 questions</p><ul><li>Ask anything about your money</li><li>No card needed</li><li>Verify your email to continue</li></ul><a class="mlp-btn is-ghost" href="/money-ai/" data-mlp-cta="plan-free">Ask 3 free questions</a></div>
+<div class="mlp-plan"><h3>Monthly</h3><div class="mlp-plan-price"><b>$1</b><span>/ month</span></div><p class="mlp-plan-note">Recurring NOVA support</p><ul><li>Keep asking after your free questions</li><li>Secure Stripe Checkout</li><li>Use the same email you verified</li></ul><a class="mlp-btn" href="/money-ai/support-nova/?plan=monthly" data-mlp-cta="plan-monthly">Continue for $1/month →</a></div>
+<div class="mlp-plan is-best"><span class="mlp-plan-badge">BEST VALUE · 2 MONTHS FREE</span><h3>Yearly</h3><div class="mlp-plan-price"><b>$10</b><span>/ year</span></div><p class="mlp-plan-note">About $0.83 a month</p><ul><li>Everything in Monthly</li><li>One payment for the whole year</li><li>Secure Stripe Checkout</li></ul><a class="mlp-btn" href="/money-ai/support-nova/?plan=yearly" data-mlp-cta="plan-yearly">Get the year for $10 →</a></div>
+</div>
+<p class="mlp-fine">Payments are processed by Stripe. Use the same email you verified with NOVA. NOVA provides educational guidance, not personalized financial, legal or tax advice.</p>
+</div>
+</section>
+<!-- 5 · SECONDARY OFFER: Bitcoin Trilogy -->
+<section class="mlp-sec mlp-trilogy mlp-dark" aria-labelledby="mlpTriTitle">
+<div class="mlp-shell mlp-tri-grid">
+<div class="mlp-tri-copy">
+<span class="mlp-kicker">Prefer to read? · MNS original</span>
+<h2 id="mlpTriTitle">The Bitcoin Trilogy.</h2>
+<p>Three short books that take you from the first block to today's money questions. The story, the mystery and the stakes, in plain English.</p>
+<ul class="mlp-tri-list">
+<li><b>01</b>The Day Bitcoin Was Born: the night money changed direction.</li>
+<li><b>02</b>Where Is Satoshi Nakamoto?: the mystery behind its creator.</li>
+<li><b>03</b>Bitcoin or Money?: the question that cuts deeper than price.</li>
+</ul>
+<div class="mlp-tri-price"><b>$9.99</b><del>$14.97</del><span>SAVE 33% · ALL 3 BOOKS</span></div>
+<div class="mlp-tri-cta"><a class="mlp-btn" href="/product/bitcoin-trilogy-complete-set/" data-mlp-cta="trilogy-set">Get the complete trilogy →</a><a class="mlp-btn is-ghost" href="/ebooks/" data-mlp-cta="ebooks-all">All MNS eBooks</a></div>
+</div>
+<div class="mlp-tri-books">
+<a class="mlp-book" href="/product/the-day-bitcoin-was-born/" data-mlp-cta="trilogy-01"><figure><img src="https://moneynosofa.com/wp-content/uploads/2026/10/01_MNS_LAB_The_Day_Bitcoin_Was_Born_4x5.webp" width="1122" height="1402" alt="Book cover: The Day Bitcoin Was Born. The night money changed direction. A developer works at night facing the city skyline." loading="lazy" decoding="async"><figcaption>BOOK 01</figcaption></figure></a>
+<a class="mlp-book" href="/product/where-is-satoshi-nakamoto-book/" data-mlp-cta="trilogy-02"><figure><img src="https://moneynosofa.com/wp-content/uploads/2026/10/02_MNS_LAB_Where_Is_Satoshi_Nakamoto_4x5.webp" width="1122" height="1402" alt="Book cover: Where Is Satoshi Nakamoto? A mystery behind the birth of Bitcoin. A man studies an evidence board on a rainy night." loading="lazy" decoding="async"><figcaption>BOOK 02</figcaption></figure></a>
+<a class="mlp-book" href="/product/bitcoin-or-money-book/" data-mlp-cta="trilogy-03"><figure><img src="https://moneynosofa.com/wp-content/uploads/2026/10/03_MNS_LAB_Bitcoin_Or_Money_4x5.webp" width="1122" height="1402" alt="Book cover: Bitcoin or Money? The question that cuts deeper than price. A man stands at a crossroads between a central bank and a glowing Bitcoin city." loading="lazy" decoding="async"><figcaption>BOOK 03</figcaption></figure></a>
+</div>
+</div>
+</section>
+<!-- 6 · FAQ / OBJECTIONS -->
+<section class="mlp-sec mlp-faq" aria-labelledby="mlpFaqTitle">
+<div class="mlp-shell mlp-faq-grid">
+<div class="mlp-faq-side"><span class="mlp-kicker">Questions</span><h2 id="mlpFaqTitle">Before you ask NOVA.</h2><p>Everything you need to know to start in the next minute.</p><a class="mlp-btn" href="/money-ai/" data-mlp-cta="faq-start">Ask NOVA free →</a></div>
+<div>
+<details open><summary>Is it really free to start?</summary><p>Yes. Your first 3 questions are free and you do not need a card. If NOVA is useful, you can continue for $1 a month or $10 a year.</p></details>
+<details><summary>What happens after my 3 free questions?</summary><p>Verify your email with NOVA, then choose monthly or yearly support through secure Stripe Checkout. Use the same email for billing so your access is recognised.</p></details>
+<details><summary>What can I ask?</summary><p>Anything about everyday money: bills, budgets, debt, savings, big purchases, side income, scams and Bitcoin. The more context you give, the clearer the answer.</p></details>
+<details><summary>What does "49% AI · 51% HI" mean?</summary><p>NOVA is AI made by humans. The AI handles the numbers and the research; the human side, judgment, values and the final decision, always stays with you.</p></details>
+<details><summary>Is NOVA financial advice?</summary><p>No. NOVA gives educational guidance to help you think clearly. For personalized financial, legal or tax advice, talk to a licensed professional.</p></details>
+<details><summary>Is my payment secure?</summary><p>Payments run on Stripe Checkout. Your card details are entered on Stripe, not on Money no Sofá.</p></details>
+</div>
+</div>
+</section>
+<!-- 7 · FINAL CTA + soft fallback (newsletter) -->
+<section class="mlp-sec mlp-final mlp-dark" id="mlpFinal" aria-labelledby="mlpFinalTitle">
+<div class="mlp-shell">
+<div class="mlp-final-cta">
+<span class="mlp-kicker">Your next money decision</span>
+<h2 id="mlpFinalTitle">Everyone else rushes. <em>You decide calmly.</em></h2>
+<p>Ask NOVA the question on your mind right now. Three answers are on us.</p>
+<a class="mlp-btn" href="/money-ai/" data-mlp-cta="final-start">Ask NOVA free →</a>
+<small>3 free questions · No card to start · Then $1/month</small>
+</div>
+<div class="mlp-news">
+<div><span class="mlp-kicker">Not ready yet? · Free</span><h3>Get the MNS Briefing.</h3><p>Money, AI, business and technology. Three useful briefings a week, filtered before they reach you.</p></div>
+<div>
+<div class="tnp tnp-subscription">
+<form method="post" action="https://moneynosofa.com/wp-admin/admin-ajax.php?action=tnp&amp;na=s">
+<input type="hidden" name="nlang" value="">
+<div class="tnp-field tnp-field-email"><label for="tnp-1">Email</label><input class="tnp-email" type="email" name="ne" id="tnp-1" value="" placeholder="Your best email" autocomplete="email" required></div>
+<div class="tnp-field tnp-field-button"><input class="tnp-submit" type="submit" value="Join free" data-mlp-cta="newsletter"></div>
+</form>
+</div>
+<p class="mlp-news-trust">No spam. No daily flood. Unsubscribe anytime.</p>
+</div>
+</div>
+</div>
+</section>
+<div class="mlp-sticky" id="mlpSticky"><span>Ask NOVA free<small>3 questions · no card</small></span><a class="mlp-btn" href="/money-ai/" data-mlp-cta="sticky">Start →</a></div>
+</div>
+<script id="mns-lp-js" data-no-optimize="1">
+(function(){
+'use strict';
+var lp=document.getElementById('mns-lp');
+if(!lp||lp.dataset.ready==='1')return;
+lp.dataset.ready='1';
+lp.classList.add('mlp-js');
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* Carousel: exact-ratio frame (16:9 desktop, 4:5 mobile), lazy images, pause control (WCAG 2.2.2), swipe, keyboard. */
+(function(){
+ var root=document.getElementById('mlpCar');if(!root)return;
+ var slides=[].slice.call(root.querySelectorAll('.mlp-slide'));if(slides.length<2)return;
+ var dotHost=root.querySelector('.mlp-car-dots'),count=root.querySelector('.mlp-car-count'),pauseBtn=root.querySelector('[data-car="pause"]');
+ var i=0,dots=[],timer=null,hover=false,focus=false,visible=true,userPaused=reduce,x0=null,swiped=false;
+ function pad(n){return(n<10?'0':'')+n;}
+ /* Lazy-load a slide. Optional slides (new NOVA art) remove themselves if the file is not on the server yet. */
+ function load(s){
+  if(!s)return;
+  s.querySelectorAll('source[data-srcset]').forEach(function(x){x.srcset=x.getAttribute('data-srcset');x.removeAttribute('data-srcset');});
+  s.querySelectorAll('img[data-src]').forEach(function(img){
+   if(s.hasAttribute('data-optional'))img.addEventListener('error',function(){drop(s);},{once:true});
+   img.src=img.getAttribute('data-src');img.removeAttribute('data-src');
+  });
+ }
+ function drop(s){
+  var k=slides.indexOf(s);if(k<0||slides.length<2)return;
+  var active=k===i;slides.splice(k,1);s.parentNode.removeChild(s);
+  if(k<i)i--;if(i>=slides.length)i=0;
+  buildDots();if(active)show(i);else paint();
+ }
+ function buildDots(){
+  while(dotHost.firstChild)dotHost.removeChild(dotHost.firstChild);
+  dots=slides.map(function(s,n){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Show slide '+(n+1)+' of '+slides.length+': '+(s.getAttribute('aria-label')||'').split('.')[0]);b.addEventListener('click',function(){go(n);});dotHost.appendChild(b);return b;});
+ }
+ function paint(){
+  slides.forEach(function(s,k){var on=k===i;s.classList.toggle('is-on',on);s.setAttribute('aria-hidden',on?'false':'true');s.tabIndex=on?0:-1;});
+  dots.forEach(function(d,k){d.setAttribute('aria-current',k===i?'true':'false');});
+  if(count)count.textContent=pad(i+1)+' / '+pad(slides.length);
+ }
+ function show(n){var len=slides.length;i=(n+len)%len;load(slides[i]);load(slides[(i+1)%len]);paint();}
+ function stop(){if(timer){clearInterval(timer);timer=null;}}
+ function play(){stop();if(!userPaused&&!hover&&!focus&&visible&&!document.hidden)timer=setInterval(function(){show(i+1);},6000);}
+ function go(n){show(n);play();}
+ function setPause(p){userPaused=p;pauseBtn.textContent=p?'►':'❚❚';pauseBtn.setAttribute('aria-label',p?'Play carousel':'Pause carousel');play();}
+ root.querySelector('[data-car="prev"]').addEventListener('click',function(){go(i-1);});
+ root.querySelector('[data-car="next"]').addEventListener('click',function(){go(i+1);});
+ pauseBtn.addEventListener('click',function(){setPause(!userPaused);});
+ root.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){go(i-1);}else if(e.key==='ArrowRight'){go(i+1);}});
+ root.addEventListener('mouseenter',function(){hover=true;stop();});
+ root.addEventListener('mouseleave',function(){hover=false;play();});
+ root.addEventListener('focusin',function(){focus=true;stop();});
+ root.addEventListener('focusout',function(){focus=false;play();});
+ var frame=root.querySelector('.mlp-car-frame');
+ frame.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;swiped=false;},{passive:true});
+ frame.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40){swiped=true;go(dx<0?i+1:i-1);}},{passive:true});
+ frame.addEventListener('click',function(e){if(swiped){e.preventDefault();swiped=false;}},true);
+ document.addEventListener('visibilitychange',play);
+ if('IntersectionObserver'in window){new IntersectionObserver(function(en){visible=en[0].isIntersecting;play();},{threshold:.25}).observe(root);}
+ buildDots();setPause(userPaused);show(0);play();
+ /* Pre-check optional slides (cheap HEAD request, no image bytes) so missing files never show up empty. */
+ if(window.fetch)slides.filter(function(s){return s.hasAttribute('data-optional');}).forEach(function(s){
+  var img=s.querySelector('img[data-src]');if(!img)return;
+  fetch(img.getAttribute('data-src'),{method:'HEAD',credentials:'same-origin'}).then(function(r){if(!r.ok)drop(s);}).catch(function(){});
+ });
+})();
+/* Example chips prefill the hero question. */
+var input=document.getElementById('mlpAskInput');
+lp.querySelectorAll('[data-mlp-prompt]').forEach(function(b){b.addEventListener('click',function(){if(!input)return;input.value=b.getAttribute('data-mlp-prompt')||'';input.focus();});});
+/* Sticky mobile CTA: visible while the hero question box is off-screen, hidden once the final CTA is on screen. */
+(function(){
+ var bar=document.getElementById('mlpSticky'),hero=document.getElementById('mlpHero'),fin=document.getElementById('mlpFinal');
+ if(!bar||!hero||!fin)return;
+ var ticking=false;
+ function upd(){ticking=false;var f=document.getElementById('mlpAsk'),r=(f||hero).getBoundingClientRect(),past=r.bottom<0||r.top>window.innerHeight,atEnd=fin.getBoundingClientRect().top<window.innerHeight;bar.classList.toggle('is-on',past&&!atEnd);}
+ function req(){if(!ticking){ticking=true;requestAnimationFrame(upd);}}
+ window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);upd();
+})();
+/* Conversion events (GTM dataLayer / gtag if present). */
+lp.addEventListener('click',function(e){
+ var el=e.target.closest&&e.target.closest('[data-mlp-cta]');if(!el)return;
+ var cta=el.getAttribute('data-mlp-cta');
+ try{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'mns_lp_cta',mns_cta:cta});if(typeof window.gtag==='function')window.gtag('event','mns_lp_cta',{mns_cta:cta});}catch(err){}
+});
+})();
+</script>
+<!-- /wp:html -->
